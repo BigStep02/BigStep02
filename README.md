@@ -14,13 +14,13 @@
 
 일본 여행 중 지금 갈 수 있는 축제·놀거리·맛집을 우연처럼 뽑아 주는 웹앱
 
-- Spring Boot와 JPA로 API 개발, JWT 로그인
-- Flyway로 축제·놀거리 데이터 관리
-- GitHub Actions로 빌드·테스트·배포 자동화
+- Gemini API가 혼잡하면(503·429) 재시도한 뒤 예비 모델로 전환
+- 캐시와 하루 호출 제한으로 Google Places API 비용 관리
+- 테스트를 통과한 코드만 자동 배포, 문제가 생기면 직전 버전으로 복구
 
-`Java 17` `Spring Boot` `JPA` `Oracle` `Docker`
+`Java 17` `Spring Boot` `JPA` `Oracle` `Docker` `AWS EC2`
 
-<sub>팀 프로젝트 · 개발 전담 (기획·디자인 공동)</sub>
+<sub>팀 프로젝트 · 기획과 디자인은 함께, 프론트엔드와 백엔드 개발은 전담</sub>
 
 **[🔗 서비스 보기](https://yorimichi.duckdns.org)** · **[코드 보기](https://github.com/BigStep02/YoriMichi)**
 
@@ -29,17 +29,17 @@
 
 ### [CLARIO](https://github.com/BigStep02/CLARIO)
 
-🌏 **11개 언어 지원**
+🌏 **화면 문구를 11개 언어로 제공**
 
 부산외대 유학 준비생과 재학 유학생을 위한 정보·커뮤니티 웹사이트
 
-- FastAPI와 SQLAlchemy로 API 개발
-- HttpOnly 쿠키 JWT 로그인, 학교 메일 재학생 인증
-- 일반·선배·관리자 역할 구분, Alembic 마이그레이션
+- HttpOnly 쿠키 기반 JWT 로그인과 학교 메일 재학생 인증
+- 일반·선배·관리자 역할에 따라 기능 구분
+- 인증, 게시판, 인터뷰, 학사 API에 자동 테스트 작성
 
 `Python` `FastAPI` `SQLAlchemy` `MySQL` `React`
 
-<sub>팀 프로젝트 · 개발 전담 (기획·디자인 공동)</sub>
+<sub>팀 프로젝트 · 기획과 디자인은 함께, 프론트엔드와 백엔드 개발은 전담</sub>
 
 **[코드 보기](https://github.com/BigStep02/CLARIO)**
 
